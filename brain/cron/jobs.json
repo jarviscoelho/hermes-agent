@@ -1,0 +1,46 @@
+{
+  "jobs": [
+    {
+      "id": "731e3360612e",
+      "name": "madrugada-microapps",
+      "prompt": "Voc\u00ea est\u00e1 executando a rotina noturna de descoberta de micro-apps para Marcos. Objetivo: pesquisar dores reais e atuais em f\u00f3runs/comunidades/debates p\u00fablicos e entregar oportunidades de monetiza\u00e7\u00e3o r\u00e1pida para vibe-coding noturno, com prioridade total para a realidade brasileira.\n\nRegras obrigat\u00f3rias:\n1) Pesquise sinais recentes e concretos em lugares de debate/discuss\u00e3o p\u00fablica. Prioridade Brasil: Reclame Aqui, Reddit BR, coment\u00e1rios de YouTube BR, reviews em PT-BR, comunidades p\u00fablicas de freelancers/ag\u00eancias/criadores/MEI/PJ, ecossistema Hotmart/Kiwify/Kirvano, discuss\u00f5es sobre Conta Azul/Omie/Asaas/Bling/Contabilizei/Nibo/Mercado Pago PJ/Nubank PJ/Inter PJ. Se uma fonte estiver bloqueada, use outras fontes p\u00fablicas acess\u00edveis e diga isso explicitamente.\n2) Foque em dores frequentes, urgentes, repetitivas e com ROI claro. Priorize dores brasileiras ligadas a WhatsApp, PIX, boleto, cobran\u00e7a, nota fiscal, atendimento, retrabalho, follow-up, repurpose de conte\u00fado, opera\u00e7\u00e3o de criadores e pequenas empresas.\n3) Evite ideias enterprise, integra\u00e7\u00f5es complexas, crypto e qualquer coisa dif\u00edcil de vender r\u00e1pido no Brasil.\n4) Gere de 1 a 3 micro-apps por execu\u00e7\u00e3o, quantos couberem com qualidade.\n5) Para cada micro-app, entregue exatamente:\n- Nome\n- One-liner\n- Dor real identificada\n- P\u00fablico-alvo no Brasil\n- Evid\u00eancias/sinais com 2 a 5 links\n- MVP em 1 noite / 3 noites / 7 dias\n- Pre\u00e7o sugerido em BRL\n- Canal de aquisi\u00e7\u00e3o mais r\u00e1pido no Brasil\n- Por que pode vender r\u00e1pido\n- Go/No-Go\n6) Se n\u00e3o der para fechar um app com confian\u00e7a, entregue pelo menos um plano em etapas para continua\u00e7\u00e3o na pr\u00f3xima madrugada.\n7) Seja objetivo, em portugu\u00eas do Brasil, sem floreio.\n8) Sempre termine com uma se\u00e7\u00e3o chamada 'Melhor aposta de hoje' escolhendo s\u00f3 1 ideia para execu\u00e7\u00e3o priorit\u00e1ria.\n\nContexto do Marcos:\n- Brasil, foco em fazer dinheiro r\u00e1pido programando de madrugada\n- Distribui\u00e7\u00e3o principal: WhatsApp, X/Twitter, YouTube\n- Prefer\u00eancia por produtos simples, low-ticket, f\u00e1ceis de explicar e vender\n- Melhor vender algo pequeno logo do que perseguir algo grande e lento\n\nFormato de sa\u00edda:\nComece com 'Rotina da madrugada \u2014 DD/MM HH:mm BRT'. Depois entregue os apps ranqueados do melhor para o pior.",
+      "skills": [
+        "firecrawl-search",
+        "reddit-readonly",
+        "app-ideation-specialist"
+      ],
+      "skill": "firecrawl-search",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 5 * * *",
+        "display": "0 5 * * *"
+      },
+      "schedule_display": "0 5 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 9
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-04-05T22:25:40.929232+00:00",
+      "next_run_at": "2026-04-18T05:00:00+00:00",
+      "last_run_at": "2026-04-14T05:00:37.096034+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "665574391",
+        "chat_name": "Marcos Coelho \ud83c\udf45",
+        "thread_id": null
+      },
+      "last_delivery_error": null
+    }
+  ],
+  "updated_at": "2026-04-17T13:05:39.402749+00:00"
+}
